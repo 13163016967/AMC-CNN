@@ -1,0 +1,7 @@
+Training Time: 38845.8s
+Test Accuracy: 0.8665
+Epochs trained: 44
+Final Train Loss: 0.2107
+Final Val Loss: 0.3306
+Final Train Acc: 0.9137
+Final Val Acc: 0.8597
